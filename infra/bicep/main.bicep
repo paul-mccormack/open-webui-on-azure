@@ -238,6 +238,7 @@ module modApimDnsRecord 'br/public:avm/res/network/private-dns-zone:0.8.0' = {
       }
     ]
   }
+  dependsOn: [modApim]
 }
 
 // MARK: - Outputs
@@ -247,7 +248,7 @@ output outApimGatewayUrl string = modApim.outputs.gatewayUrl
 output outApimSystemAssignedPrincipalId string = modApim.outputs.systemAssignedMIPrincipalId
 output outAppInsightsConnectionString string = modMonitoring.outputs.appInsightsConnectionString
 output outAppInsightsResourceId string = modMonitoring.outputs.appInsightsResourceId
-output outAppGatewayPublicIp string = modPublicIps[0].outputs.resourceId
+output outAppGatewayPublicIp string = modPublicIps[0].outputs.ipAddress
 output outApimPublicIp string = modPublicIps[1].outputs.ipAddress
 output outVirtualNetworkResourceId string = modNetworking.outputs.virtualNetworkResourceId
 output outVirtualNetworkName string = modNetworking.outputs.virtualNetworkName

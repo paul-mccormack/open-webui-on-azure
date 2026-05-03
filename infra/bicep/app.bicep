@@ -571,7 +571,7 @@ module modContainerApp 'br/public:avm/res/app/container-app:0.19.0' = {
           }
           {
             name: 'DATA_DIR'
-            value: '/app/data'
+            value: '/app/backend/data'
           }
           {
             name: 'WEBUI_NAME'
